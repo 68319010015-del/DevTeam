@@ -1,0 +1,216 @@
+
+/* =================================
+   PREMIUM WEBSITE DESIGN
+   Dark + Neon + Glassmorphism
+================================= */
+
+/* รีเซ็ตค่าเริ่มต้น */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* พื้นหลังเว็บไซต์ */
+body {
+    font-family: "Tahoma", sans-serif;
+    background: linear-gradient(
+        135deg,
+        #080b18,
+        #111936,
+        #211044,
+        #080b18
+    );
+
+    background-size: 300% 300%;
+    animation: backgroundMove 12s ease infinite;
+
+    color: #ffffff;
+    min-height: 100vh;
+    padding: 40px 7%;
+    line-height: 1.8;
+}
+
+/* เอฟเฟกต์พื้นหลังเคลื่อนไหว */
+@keyframes backgroundMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* เมนูนำทาง */
+body > a {
+    display: inline-block;
+    color: #c5b8ff;
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    padding: 10px 18px;
+    margin: 5px 3px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(10px);
+
+    transition: 0.35s;
+}
+
+/* เอฟเฟกต์เมื่อชี้เมาส์ */
+body > a:hover {
+    color: white;
+
+    background: linear-gradient(
+        135deg,
+        #7655ff,
+        #bd45ff
+    );
+
+    border-color: #bd8aff;
+
+    box-shadow:
+        0 0 15px #8255ff,
+        0 0 35px rgba(150,70,255,0.5);
+
+    transform: translateY(-4px);
+}
+
+/* เส้นแบ่งเมนู */
+hr {
+    border: none;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #9b65ff,
+        #35d9ff,
+        transparent
+    );
+
+    margin: 25px 0 45px;
+
+    box-shadow: 0 0 15px #8c55ff;
+}
+
+/* หัวข้อหลัก */
+h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: bold;
+
+    margin-bottom: 25px;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #a68cff,
+        #42dfff
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    text-shadow: 0 0 25px rgba(135,90,255,0.2);
+
+    animation: fadeIn 1s ease;
+}
+
+/* ข้อความทั่วไป */
+p {
+    font-size: 18px;
+    color: #d5d9ed;
+
+    margin-bottom: 18px;
+
+    animation: fadeIn 1.2s ease;
+}
+
+/* รายการบริการ */
+ul {
+    margin: 25px 0;
+    padding: 25px 45px;
+
+    max-width: 650px;
+
+    background: rgba(255,255,255,0.06);
+
+    border: 1px solid rgba(160,130,255,0.25);
+    border-radius: 20px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.25),
+        0 0 20px rgba(125,80,255,0.1);
+}
+
+/* รายการแต่ละข้อ */
+li {
+    color: #e2dcff;
+    font-size: 17px;
+
+    padding: 10px 0;
+
+    transition: 0.3s;
+}
+
+/* เอฟเฟกต์รายการ */
+li:hover {
+    color: #55e6ff;
+    transform: translateX(10px);
+}
+
+/* แอนิเมชันปรากฏ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ปรับหน้าจอมือถือ */
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 5%;
+    }
+
+    body > a {
+        font-size: 14px;
+        padding: 8px 10px;
+        margin: 4px 1px;
+    }
+
+    hr {
+        margin: 20px 0 30px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    ul {
+        padding: 20px 35px;
+    }
+}
